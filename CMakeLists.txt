@@ -1,12 +1,11 @@
 cmake_minimum_required(VERSION 3.30)
 
-set(VERSION_PREFIX "cpux86" CACHE STRING "Prefix for generated files and definitions")
+set(VERSION_PREFIX "cpux86" )
+set(GCO_VERSION_SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
 
-# Install semantic version from github plugin
-include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/get-latest-cpm.cmake)
-CPMAddPackage("gh:B3DScanner/Version.cmake#master")
+include(cmake/get-latest-version.cmake)
 
-project(cpu-x86 VERSION ${VERSION_SEMANTIC} LANGUAGES CXX)
+project(${VERSION_PREFIX} VERSION ${${VERSION_PREFIX}_VERSION_SEMANTIC} LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_DEBUG_POSTFIX d)
@@ -18,7 +17,7 @@ endif()
 
 add_subdirectory(src/x86)
 
-install(TARGETS ${PROJECT_NAME} cmakeVersion
+install(TARGETS ${PROJECT_NAME} ${VERSION_PREFIX}_cmakeVersion
     EXPORT ${PROJECT_NAME}Targets
     FILE_SET HEADERS
     LIBRARY DESTINATION lib
