@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+# [1.2.0](https://github.com/B3DScanner/cpu-x86/compare/v1.1.3...v1.2.0) (2025-12-01)
+
+
+### Features
+
+* **cpu-x86:** Updated Version.cmake ([45534e8](https://github.com/B3DScanner/cpu-x86/commit/45534e8bc5554c34197df0d087279d2b9c836af3))
+
 ## [1.1.3](https://github.com/B3DScanner/cpu-x86/compare/v1.1.2...v1.1.3) (2025-05-21)
 
 
