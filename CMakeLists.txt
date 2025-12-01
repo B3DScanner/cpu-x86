@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.30)
 
 set(VERSION_PREFIX "cpux86" )
-set(GCO_VERSION_SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+set(${VERSION_PREFIX}_VERSION_SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
 
 include(cmake/get-latest-version.cmake)
 
