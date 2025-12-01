@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.1](https://github.com/B3DScanner/cpu-x86/compare/v1.2.0...v1.2.1) (2025-12-01)
+
+
+### Bug Fixes
+
+* **CMakeLists.txt:** Updated GCO_VERSION_SOURCE_DIR to VERSION_PREFIX ([ee4cb9b](https://github.com/B3DScanner/cpu-x86/commit/ee4cb9b6ebe95dfc373e37efed26cfdf3feab7bb))
+
 # [1.2.0](https://github.com/B3DScanner/cpu-x86/compare/v1.1.3...v1.2.0) (2025-12-01)
 
 
